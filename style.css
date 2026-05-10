@@ -1,0 +1,62 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    margin: 50px;
+    background-image: url(./img/naruto.webp);
+}
+
+.login-card{
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 100px black;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: auto;
+}
+
+
+input{
+    padding: 12px;
+    margin: 1px 0px 1px 0px;
+    border: 1px solid black;
+    font-size: 15px;
+    border-radius: 5px;
+    font-style: italic;
+}
+button{
+    color: white;
+    background-color: cadetblue;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 5px;
+    font-style: italic;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+p{
+    text-align: center;
+    font-style: italic;
+    font-size: 15px;
+    margin: 10px 0px 10px 0px;
+}
+.create{
+    color: white;
+    background-color: chartreuse;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-style: italic;
+    font-size: 20px;
+
+}
